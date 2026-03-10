@@ -147,5 +147,3 @@ mysql-connector-python
 ```
 
 ---
-
-*Project PM-PR-0019 | FicZon Inc | Data Science Team*
